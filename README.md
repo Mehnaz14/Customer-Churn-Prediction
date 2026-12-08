@@ -119,3 +119,19 @@ Actual evaluation results and interpretation will be added after running the com
 Key Findings
 
 This section will summarize the important patterns discovered during exploratory analysis, the most influential features, and the final model's performance.
+
+Future Improvements
+
+Hyperparameter optimization
+
+Explainable AI using SHAP
+
+Churn probability analysis and customer risk segmentation
+
+Model deployment using Streamlit
+
+Further investigation of customer retention strategies
+
+Project Motivation
+
+This project is part of my learning journey in Data Science, with an interest in predictive modelling, customer analytics and machine learning.
