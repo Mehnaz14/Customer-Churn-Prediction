@@ -45,10 +45,6 @@ The dataset includes variables such as:
 - Active Membership Status
 - Customer Churn Status
 
-**Dataset source:** [Add the exact original dataset URL here]
-
-**Dataset attribution:** [Add the dataset creator or publisher and license information here.]
-
 The target variable represents whether a customer has churned.
 
 ## 🛠️ Tools and Technologies
