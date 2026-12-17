@@ -148,6 +148,16 @@ The project compares five classification algorithms to identify the most suitabl
 
 ![Confusion Matrix](Confusion%20matrix.png.png)
 
+## 🔬 Research Contribution
+
+This project explores the application of supervised machine learning techniques to customer churn prediction.
+
+The main contribution is the comparative evaluation of multiple classification algorithms to understand their effectiveness in identifying customers at risk of leaving a banking service.
+
+The analysis also investigates customer characteristics and predictive features that may support better understanding of churn behaviour.
+
+As a future research direction, Explainable AI techniques such as SHAP can be incorporated to improve model interpretability and understand individual customer-level predictions.
+
 ## 🔍 Key Findings
 
 Complete this section using the actual results from your analysis.
