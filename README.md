@@ -130,16 +130,6 @@ The project includes visualisations to investigate customer behaviour and churn 
 
 The project compares five classification algorithms to identify the most suitable model for customer churn prediction.
 
-**Add your actual results after running the complete notebook.**
-
-| Model | Accuracy | Precision | Recall | F1-score | ROC-AUC |
-|---|---|---|---|---|---|
-| Logistic Regression | Add result | Add result | Add result | Add result | Add result |
-| Random Forest | Add result | Add result | Add result | Add result | Add result |
-| Gradient Boosting | Add result | Add result | Add result | Add result | Add result |
-| AdaBoost | Add result | Add result | Add result | Add result | Add result |
-| Support Vector Classifier | Add result | Add result | Add result | Add result | Add result |
-
 ### Model Comparison Visualisation
 
 ![Model Comparison](Model%20comparison.png.png)
