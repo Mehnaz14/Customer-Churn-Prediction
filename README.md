@@ -184,50 +184,6 @@ Complete this section using the actual results from your analysis.
 - Evaluation on additional customer datasets.
 - Deployment of the selected model using Streamlit.
 
-## 📁 Repository Structure
-
-```text
-Customer-Churn-Prediction/
-│
-├── Customer-Churn-Prediction.ipynb
-├── customer_data.csv
-├── requirements.txt
-├── README.md
-│
-├── Confusion matrix.png.png
-├── Model comparison.png.png
-├── Tenure destribution.png.png
-├── churn_rate_vs_number_of_products.png.png
-└── correlation_heatmap.png.png
-```
-
-## ▶️ How to Run the Project
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/Mehnaz14/Customer-Churn-Prediction.git
-```
-
-2. Navigate to the project folder:
-
-```bash
-cd Customer-Churn-Prediction
-```
-
-3. Install the required libraries:
-
-```bash
-pip install -r requirements.txt
-```
-
-4. Open the Jupyter Notebook:
-
-```bash
-jupyter notebook
-```
-
-5. Open `Customer-Churn-Prediction.ipynb` and run the cells.
 
 ## 📚 Learning Outcomes
 
@@ -251,4 +207,4 @@ GitHub: [Mehnaz14](https://github.com/Mehnaz14)
 
 ---
 
-*This project is part of my learning journey in Data Science, with an academic interest in predictive modelling, customer analytics, and machine learning.*
+
