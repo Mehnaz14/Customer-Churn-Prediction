@@ -150,14 +150,14 @@ As a future research direction, Explainable AI techniques such as SHAP can be in
 
 ## 🔍 Key Findings
 
-Complete this section using the actual results from your analysis.
+## 🔍 Key Findings
 
-- **Churn patterns:** Describe the customer characteristics associated with churn.
-- **Customer behaviour:** Explain the relationships you observed between tenure, age, product usage, and churn.
-- **Model performance:** Identify the best-performing model based on your chosen evaluation metric.
-- **Important features:** Explain which features were most influential in your final model.
-- **Business interpretation:** Discuss how these findings could help banks improve customer retention.
-
+- **Best model:** Gradient Boosting had the highest mean ROC-AUC (0.862) in 5-fold cross-validation.
+- **Test results:** ROC-AUC 0.869, accuracy 86.45%, precision 0.770, recall 0.477, F1-score 0.589.
+- **Important features:** Age and number of products were the most influential, far ahead of the others.
+- **Limitation:** The model finds only about 48% of the customers who actually left.
+- **Next step:** Adjust the probability threshold to catch more churning customers.
+  
 ## ⚠️ Limitations
 
 - Model performance depends on the quality and representativeness of the available dataset.
